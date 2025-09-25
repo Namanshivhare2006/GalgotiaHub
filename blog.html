@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome 6.6.0 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="images/logo.png" /></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <!-- Hamburger Menu Icon -->
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+      </nav>
+
+      <h1>Our Certificate & Online Programs For 2024</h1>
+    </section>
+    <!--blog page content-->
+    <section class="blog-content">
+      <div class="row">
+        <div class="left">
+          <img src="images/certificate.jpg" />
+          <h2>Our Certificate & Online Programs For 2024</h2>
+          <p>
+            Galgotias University is proud to offer a diverse range of
+            certificate and online programs designed to equip students and
+            professionals with the skills needed for the modern world. Our 2024
+            programs cover areas such as technology, management, finance, and
+            creative arts, providing flexible learning options that fit your
+            schedule.
+          </p>
+          <br />
+          <p>
+            Whether you are looking to upskill, reskill, or explore a new career
+            path, our online courses are crafted by industry experts and
+            academic leaders to ensure high-quality learning. Students will
+            benefit from interactive content, live sessions, and practical
+            assignments that prepare them for real-world challenges.
+          </p>
+          <br />
+          <p>
+            Step into the future with Galgotias University’s 2024 certificate
+            and online programs. Designed for learners of all backgrounds, these
+            programs provide practical knowledge and industry-relevant skills in
+            fields like technology, business, data science, and more.
+          </p>
+          <br />
+          <p>
+            Enroll today and experience a transformative learning journey with
+            Galgotias University’s 2024 online and certificate programs. Your
+            growth, your schedule, your success!
+          </p>
+          <div class="comment-box">
+            <h3>Leave a comment</h3>
+            <form class="comment-form">
+              <input type="text" placeholder="Enter Name" />
+              <input type="email" placeholder="Enter Email" />
+              <textarea rows="5" placeholder="Your comment"></textarea>
+
+              <button type="submit" class="hero-btn red-btn">
+                POST COMMENT
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="blog-right">
+          <h3>Post Categories</h3>
+          <div>
+            <span>Business Analytics</span>
+            <span>24</span>
+          </div>
+          <div>
+            <span>Business Analytics</span>
+            <span>24</span>
+          </div>
+          <div>
+            <span>Business Analytics</span>
+            <span>24</span>
+          </div>
+          <div>
+            <span>Business Analytics</span>
+            <span>24</span>
+          </div>
+          <div>
+            <span>Business Analytics</span>
+            <span>24</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--footer-->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        © 2025 Galgotias University | Excellence in Education, Innovation &
+        Research | Recognized among India’s Top Universities<br />
+        with 100% Placement Assistance | Shaping Futures, Building Careers,
+        Empowering Leaders
+      </p>
+      <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+
+      <p>Made by Naman Shivhare</p>
+    </section>
+
+    <!--javascript for toggle-->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
